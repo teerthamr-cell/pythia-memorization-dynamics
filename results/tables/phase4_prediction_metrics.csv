@@ -1,0 +1,2 @@
+n_train_observations,n_test_observations,n_train_sequences,n_test_sequences,test_auc,test_accuracy,test_base_rate,test_precision_at_top_decile
+7000,3000,1400,600,0.9368961110631528,0.9026666666666666,0.17466666666666666,0.83

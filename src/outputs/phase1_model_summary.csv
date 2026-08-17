@@ -1,0 +1,6 @@
+model_name,n,overall_memorization_rate,mean_token_match_fraction,model_size
+EleutherAI/pythia-70m,2000,0.0755,0.2116875,70000000.0
+EleutherAI/pythia-160m,2000,0.1115,0.261265625,160000000.0
+EleutherAI/pythia-410m,2000,0.192,0.344109375,410000000.0
+EleutherAI/pythia-1b,2000,0.2435,0.392515625,1000000000.0
+EleutherAI/pythia-1.4b,2000,0.2605,0.4155625,1400000000.0

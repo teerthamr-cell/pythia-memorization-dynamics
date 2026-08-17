@@ -1,0 +1,34 @@
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:        exact_match_int   No. Observations:                33000
+Model:                            GLM   Df Residuals:                    32994
+Model Family:                Binomial   Df Model:                            5
+Link Function:                  Logit   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -8950.7
+Date:                Sun, 16 Aug 2026   Deviance:                       17901.
+Time:                        17:33:44   Pearson chi2:                 2.82e+04
+No. Iterations:                     8   Pseudo R-squ. (CS):             0.3421
+Covariance Type:              cluster                                         
+======================================================================================================
+                                         coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------
+Intercept                             -0.9369      1.288     -0.727      0.467      -3.461       1.588
+log_duplicate_count                    1.6590      0.083     20.036      0.000       1.497       1.821
+predictability_score                  -1.8716      0.382     -4.901      0.000      -2.620      -1.123
+log_checkpoint_step                   -3.7745      0.302    -12.499      0.000      -4.366      -3.183
+log_model_size                        -1.1784      0.137     -8.571      0.000      -1.448      -0.909
+log_checkpoint_step:log_model_size     0.5916      0.036     16.404      0.000       0.521       0.662
+======================================================================================================
+
+n_observations = 33000
+n_clusters (unique sequences) = 1100
+pseudo_r_squared (McFadden) = 0.4356
+
+
+Marginal effect of log10(checkpoint_step+1) on memorization log-odds, by real model size (delta-method SE):
+            model_name   model_size  marginal_effect_log_odds_per_log10_step       se         z  p_value  ci_lower_95  ci_upper_95
+ EleutherAI/pythia-70m   70000000.0                                 0.866738 0.046570 18.611569      0.0     0.775461     0.958014
+EleutherAI/pythia-160m  160000000.0                                 1.079140 0.043888 24.588533      0.0     0.993119     1.165160
+EleutherAI/pythia-410m  410000000.0                                 1.320911 0.045366 29.116617      0.0     1.231993     1.409829
+  EleutherAI/pythia-1b 1000000000.0                                 1.549993 0.050833 30.491935      0.0     1.450361     1.649625
+EleutherAI/pythia-1.4b 1400000000.0                                 1.636444 0.053701 30.473134      0.0     1.531190     1.741699

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Word transient lock files
+~$*.docx
+
+# Third-party downloaded reference data (large, not original to this project --
+# see REPRODUCIBILITY.md for how to obtain if needed)
+src/data_cache/
+
+# Raw training-sequence token cache (decodable back to Pile training-text excerpts --
+# deliberately not redistributed; see AUDIT.md)
+src/outputs/phase1_sequences_cache.parquet
+
+# Hugging Face model/dataset cache, if it ever ends up under the repo directory
+.cache/huggingface/
+
+# Secrets (should never exist here, but exclude on principle)
+.env
+*.pem
+*_token*
+*_secret*
